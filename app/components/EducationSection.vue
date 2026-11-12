@@ -84,32 +84,7 @@
 </template>
 
 <script setup lang="ts">
-import { onMounted, onBeforeUnmount } from 'vue';
-
-let triggers: any[] = [];
-
-onMounted(async () => {
-  if (import.meta.client) {
-    const { gsap } = await import('gsap');
-    const { ScrollTrigger } = await import('gsap/ScrollTrigger');
-    gsap.registerPlugin(ScrollTrigger);
-
-    triggers = ScrollTrigger.batch('.edu-item', {
-      onEnter: (elements) => {
-        gsap.fromTo(elements, 
-          { opacity: 0, y: 30 },
-          { opacity: 1, y: 0, duration: 0.7, ease: 'power2.out', stagger: 0.12 }
-        );
-      },
-      start: 'top 88%',
-      once: true
-    });
-  }
-});
-
-onBeforeUnmount(() => {
-  triggers.forEach(t => t.kill());
-});
+useScrollReveal('.edu-item', { y: 30, duration: 0.7, stagger: 0.12 });
 </script>
 
 <style scoped>

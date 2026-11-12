@@ -167,7 +167,7 @@ const currentYear = new Date().getFullYear();
               </a>
 
               <a
-                href="https://www.linkedin.com/in/paul-thomas-strasbourg/"
+                href="https://www.linkedin.com/in/paul-thomas-cs/"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="flex items-center justify-between px-3 py-2 border border-white/[0.06] bg-white/[0.02] font-mono text-xs text-secondary/80 hover:text-accent hover:border-accent/30 hover:bg-accent/[0.04] transition-all duration-300 group"
@@ -226,6 +226,3 @@ const currentYear = new Date().getFullYear();
     </div>
   </footer>
 </template>
-
-<style scoped>
-</style>

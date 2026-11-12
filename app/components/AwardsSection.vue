@@ -57,7 +57,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted, onBeforeUnmount } from 'vue';
+import { ref } from 'vue';
 
 const isHoveringAward = ref(false);
 const activeAward = ref<any>(null);
@@ -84,10 +84,10 @@ const awardsData = [
     subtitle: 'Ranked among the top performers in a competitive national challenge evaluating Cyber, AI / ML, Software Development, and Cloud.'
   },
   {
-    title: 'TOEIC — 875/990',
-    date: 'Mar 2025',
+    title: 'TOEIC — 925/990',
+    date: 'Nov 2026',
     icon: '/images/awards/toeic.webp',
-    subtitle: 'Scored 875/990, certifying advanced professional English proficiency.'
+    subtitle: 'Scored 925/990, certifying advanced professional English proficiency.'
   },
   {
     title: 'Pix Certification — 553/768',
@@ -97,30 +97,7 @@ const awardsData = [
   }
 ];
 
-let triggers: any[] = [];
-
-onMounted(async () => {
-  if (import.meta.client) {
-    const { gsap } = await import('gsap');
-    const { ScrollTrigger } = await import('gsap/ScrollTrigger');
-    gsap.registerPlugin(ScrollTrigger);
-
-    triggers = ScrollTrigger.batch('.award-item', {
-      onEnter: (elements) => {
-        gsap.fromTo(elements, 
-          { opacity: 0, y: 30 },
-          { opacity: 1, y: 0, duration: 0.6, ease: 'power2.out', stagger: 0.08 }
-        );
-      },
-      start: 'top 88%',
-      once: true
-    });
-  }
-});
-
-onBeforeUnmount(() => {
-  triggers.forEach(t => t.kill());
-});
+useScrollReveal('.award-item', { y: 30, duration: 0.6, stagger: 0.08 });
 </script>
 
 <style scoped>

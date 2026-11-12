@@ -40,7 +40,7 @@ useHead({
         url: 'https://pthomas.fr',
         sameAs: [
           'https://github.com/PLRpower',
-          'https://www.linkedin.com/in/paul-thomas-strasbourg/'
+          'https://www.linkedin.com/in/paul-thomas-cs/'
         ],
         knowsAbout: [
           'Artificial Intelligence',

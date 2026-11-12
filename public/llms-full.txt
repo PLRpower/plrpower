@@ -7,18 +7,18 @@
 - Email: contact@pthomas.fr
 - Portfolio: https://pthomas.fr
 - GitHub: https://github.com/PLRpower
-- LinkedIn: https://www.linkedin.com/in/paul-thomas-strasbourg/
+- LinkedIn: https://www.linkedin.com/in/paul-thomas-cs/
 - Target Goal: 3 to 4-month international internship starting June–July 2027 in AI, Embedded Systems, or Distributed Computing.
 
 ## 2. Academic & Professional Background
-- **LINEACT Laboratory (CESI Research)**: Apprentice Research Engineer (Oct 2024 – Present, Strasbourg, FR). Focus on distributed Federated Learning frameworks across physical heterogeneous micro-clusters (Raspberry Pi 4 / 5, NVIDIA Jetson, Linux aggregation servers), latency analysis, gradient compression, and non-IID time-series convergence under network constraints.
-- **CESI Graduate School of Engineering**: Master of Science / Diplôme d'Ingénieur in Computer Science (2022 – 2027). Specializations in algorithms, systems engineering, machine learning, embedded architectures, and low-level networks.
+- **LINEACT Laboratory (CESI Research)**: Apprentice Research Engineer (Oct 2025 – Present, Strasbourg, FR). Focus on distributed Federated Learning frameworks across physical heterogeneous micro-clusters (Raspberry Pi 4 / 5, NVIDIA Jetson, Linux aggregation servers), latency analysis, gradient compression, and non-IID time-series convergence under network constraints.
+- **CESI Graduate School of Engineering**: Master of Science / Diplôme d'Ingénieur in Computer Science (2023 – 2028). Specializations in algorithms, systems engineering, machine learning, embedded architectures, and low-level networks.
 
 ## 3. Core Technical Skills
 - **Languages**: Python, C, C++ (C++20), C# (.NET 10), TypeScript, JavaScript, Java, Kotlin, PHP 8+, SQL, Bash, PowerShell.
 - **Machine Learning & AI**: PyTorch, TensorFlow, Scikit-learn, Hugging Face LeRobot, PennyLane, Qiskit, OpenCV, YOLO (YOLO Pose / YOLO 12-class), Federated Learning (FedAvg, FedProx), Edge AI.
 - **Embedded & Hardware**: Arduino (AVR ATmega328 bare-metal), Raspberry Pi 4/5, NVIDIA Jetson, ROS 2, LiDAR SLAM, Nav2, SO-ARM101 robotic arm, BME280, GPS, I2C, SPI, UART, Timer ISRs.
-- **Systems & Web**: Nuxt 3, Vue 3, React 18, Vite, Node.js, Next.js, Supabase, Tailwind CSS, Docker, Docker Swarm, Redis, MySQL, Eloquent ORM, Spigot / Forge, Netty, HikariCP, GSAP, WebSockets, MQTT.
+- **Systems & Web**: Nuxt 4, Vue 3, React 18, Vite, Node.js, Next.js, Supabase, Tailwind CSS, Docker, Docker Swarm, Redis, MySQL, Eloquent ORM, Spigot / Forge, Netty, HikariCP, GSAP, WebSockets, MQTT.
 - **Operations Research & Math**: PuLP / CBC (Branch and Cut), Integer Linear Programming (ILP), Miller-Tucker-Zemlin (MTZ) constraints, Genetic Algorithms (Order Crossover OX), NetworkX, Dijkstra, Graph Theory.
 
 ---
@@ -86,7 +86,7 @@
 ### 7. Hydro Regen: Regenerative Hydrology Platform
 - **URL**: https://pthomas.fr/projects/hydro-regen
 - **GitHub**: https://github.com/PLRpower/hydro-regen
-- **Awards**: 3rd Place Overall & "Coup de Cœur" Jury Award from the Office International de l'Eau (OiEau) at Aquathon 2024.
+- **Awards**: 3rd Place Overall & "Coup de Cœur" Jury Award from the Office International de l'Eau (OiEau) at Aquathon 2025.
 - **Stack**: Nuxt.js, Vue 3, Leaflet, OpenStreetMap, Tailwind CSS
 - **Description**: Interactive geospatial decision-support tool built in 48 hours within a 10-person interdisciplinary team of engineers, hydrologists, and environmental specialists. Implements Prof. Karl Matthias Wantzen's regenerative hydrology principles, enabling users to explore watershed boundaries ("bassins versants"), draw custom intervention polygons, and simulate ecological water retention interventions.
 

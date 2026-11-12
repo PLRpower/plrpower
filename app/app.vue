@@ -1,7 +1,5 @@
 <script setup lang="ts">
 useHead({
-  htmlAttrs: { lang: 'en', class: 'bg-[#0a0a0a] text-[#e2e2e2]' },
-  bodyAttrs: { class: 'bg-[#0a0a0a] text-[#e2e2e2]' },
   title: 'Paul Thomas | AI / ML & Embedded Systems Engineer & Student',
   meta: [
     { name: 'description', content: 'CS engineering student & apprentice researcher at LINEACT Laboratory in AI, Embedded Systems and Machine Learning.' }
@@ -31,8 +29,6 @@ useHead({
 
 <style>
 html, body {
-  background-color: #0a0a0a !important;
-  color: #e2e2e2;
   margin: 0;
   padding: 0;
   min-height: 100vh;

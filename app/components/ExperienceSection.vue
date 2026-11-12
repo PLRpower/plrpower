@@ -170,7 +170,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, computed, onMounted, onBeforeUnmount } from 'vue';
+import { ref, computed } from 'vue';
 
 const activeIdx = ref(0);
 
@@ -254,30 +254,7 @@ const experiencesData = [
 ];
 
 const activeExp = computed(() => experiencesData[activeIdx.value] ?? experiencesData[0]!);
-let triggers: any[] = [];
-
-onMounted(async () => {
-  if (import.meta.client) {
-    const { gsap } = await import('gsap');
-    const { ScrollTrigger } = await import('gsap/ScrollTrigger');
-    gsap.registerPlugin(ScrollTrigger);
-
-    triggers = ScrollTrigger.batch('.exp-reveal', {
-      onEnter: (elements) => {
-        gsap.fromTo(elements, 
-          { opacity: 0, y: 25 },
-          { opacity: 1, y: 0, duration: 0.6, ease: 'power2.out' }
-        );
-      },
-      start: 'top 88%',
-      once: true
-    });
-  }
-});
-
-onBeforeUnmount(() => {
-  triggers.forEach(t => t.kill());
-});
+useScrollReveal('.exp-reveal', { y: 25, duration: 0.6 });
 </script>
 
 <style scoped>

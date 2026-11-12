@@ -91,33 +91,10 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted, onBeforeUnmount } from 'vue';
+import { ref } from 'vue';
 
 const ledOn = ref(false);
-let triggers: any[] = [];
-
-onMounted(async () => {
-  if (import.meta.client) {
-    const { gsap } = await import('gsap');
-    const { ScrollTrigger } = await import('gsap/ScrollTrigger');
-    gsap.registerPlugin(ScrollTrigger);
-
-    triggers = ScrollTrigger.batch('.skill-card', {
-      onEnter: (elements) => {
-        gsap.fromTo(elements, 
-          { opacity: 0, y: 30 },
-          { opacity: 1, y: 0, duration: 0.6, ease: 'power2.out', stagger: 0.08 }
-        );
-      },
-      start: 'top 88%',
-      once: true
-    });
-  }
-});
-
-onBeforeUnmount(() => {
-  triggers.forEach(t => t.kill());
-});
+useScrollReveal('.skill-card', { y: 30, duration: 0.6, stagger: 0.08 });
 </script>
 
 <style scoped>

@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen bg-bg text-primary pt-32 pb-32 px-6 md:px-10 overflow-hidden">
+  <div class="min-h-screen bg-bg-primary text-primary pt-32 pb-32 px-6 md:px-10 overflow-hidden">
     <!-- Abstract background -->
     <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-accent/5 blur-[150px] rounded-full pointer-events-none -translate-y-1/2 translate-x-1/3 z-0"></div>
 

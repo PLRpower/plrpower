@@ -11,8 +11,6 @@ export interface ProjectHighlight {
 export interface ProjectSectionItem {
   title?: string;
   description: string;
-  badge?: string;
-  code?: string;
 }
 
 export interface ProjectSection {
@@ -20,17 +18,10 @@ export interface ProjectSection {
   subtitle?: string;
   content?: string;
   items?: ProjectSectionItem[];
-  code?: {
-    language: string;
-    code: string;
-    filename?: string;
-  };
   table?: {
     headers: string[];
     rows: string[][];
   };
-  image?: string;
-  imageCaption?: string;
 }
 
 export interface ProjectGalleryItem {
@@ -768,7 +759,7 @@ export const projects: Project[] = [
   {
     id: 'hydro-regen',
     title: 'Hydro Regen: Regenerative Hydrology Platform',
-    label: 'Aquathon 2024 — 3rd Place & Jury Award',
+    label: 'Aquathon 2025 — 3rd Place & Jury Award',
     category: 'Hackathon Winner',
     tech: 'Nuxt.js | Vue 3 | Leaflet & OpenStreetMap | Tailwind CSS | Spatial Data',
     techs: ['Nuxt.js', 'Vue 3', 'Leaflet / OSM', 'Tailwind CSS', 'Hackathon'],
@@ -799,7 +790,7 @@ export const projects: Project[] = [
       {
         url: '/images/projects/hydro-regen/award-trophy.webp',
         title: 'Official Hackathon Award Trophy',
-        caption: "Celebrating 3rd Place overall and the 'Coup de Cœur' Jury Award from the Office International de l'Eau at the Aquathon 2024 finale.",
+        caption: "Celebrating 3rd Place overall and the 'Coup de Cœur' Jury Award from the Office International de l'Eau at the Aquathon 2025 finale.",
         span: 'half'
       },
       {

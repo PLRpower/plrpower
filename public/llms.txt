@@ -6,14 +6,14 @@
 
 - [Portfolio](https://pthomas.fr): Main engineering portfolio and interactive showcase.
 - [GitHub](https://github.com/PLRpower): Open source repositories, embedded systems, and machine learning models.
-- [LinkedIn](https://www.linkedin.com/in/paul-thomas-strasbourg/): Professional profile, academic background, and publications.
+- [LinkedIn](https://www.linkedin.com/in/paul-thomas-cs/): Professional profile, academic background, and publications.
 - [Email Contact](mailto:contact@pthomas.fr): Direct contact for inquiries and research opportunities.
 
 ## Key Focus Areas
 
 - **Distributed AI & Federated Learning**: Designing, implementing, and evaluating decentralized collaborative machine learning architectures across physical edge device clusters (Raspberry Pi 4/5, NVIDIA Jetson, Linux aggregation servers).
 - **Embedded Systems & Low-Level**: Firmware engineering in C/C++, AVR ATmega328 bare-metal, ROS 2, Linux kernels, real-time sensor ingestion, non-blocking Timer ISRs, serial/MQTT/WebSocket protocols.
-- **Full-Stack, Systems & Operations Research**: Scalable systems in C# (.NET 10), Python, PyTorch, C++20, TypeScript, Nuxt 3, React, Docker Swarm, and combinatorial optimization solvers (PuLP/CBC, Genetic Algorithms).
+- **Full-Stack, Systems & Operations Research**: Scalable systems in C# (.NET 10), Python, PyTorch, C++20, TypeScript, Nuxt 4, React, Docker Swarm, and combinatorial optimization solvers (PuLP/CBC, Genetic Algorithms).
 
 ## Projects & Engineering Artifacts
 
@@ -23,7 +23,7 @@
 - [Delivery Route Optimization (TSP-CP)](https://pthomas.fr/projects/vehicle-route-optimization): Operations research platform solving Traveling Salesman Problems with Precedence Constraints using exact ILP (PuLP/CBC), heuristics, and Genetic Algorithms.
 - [Conway's Game of Life](https://pthomas.fr/projects/conway-game-of-life): High-performance C++20 cellular automaton with OpenMP multi-threading, SFML/Console dual rendering, and SOLID architecture.
 - [WorldWide Weather Watcher (3W)](https://pthomas.fr/projects/embedded-weather-station): Resilient maritime embedded weather station on Arduino UNO R3 with SysML modeling, 4 state-machine operational modes, and FAT32 fail-safe SD rotation.
-- [Hydro Regen](https://pthomas.fr/projects/hydro-regen): Award-winning regenerative hydrology mapping platform (3rd Place & Jury's Favorite from Office International de l'Eau at Aquathon 2024).
+- [Hydro Regen](https://pthomas.fr/projects/hydro-regen): Award-winning regenerative hydrology mapping platform (3rd Place & Jury's Favorite from Office International de l'Eau at Aquathon 2025).
 - [À la carte](https://pthomas.fr/projects/a-la-carte): Modern collaborative kitchen operating system with multi-modal AI (camera OCR, Gemini suggestions, URL scraper) and Supabase PostgreSQL RLS.
 - [RobotKraft — Autonomous Robotic Arm](https://pthomas.fr/projects/robotkraft): Embodied AI and imitation learning on physical SO-ARM101 arms using Hugging Face LeRobot and Docker.
 - [Avenird](https://pthomas.fr/projects/avenird): Digital sovereignty and open-source education platform built in 15h for Nuit de l'Info 2025, featuring TruthBot AI Arena and anti-ergonomic UI.

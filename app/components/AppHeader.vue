@@ -40,7 +40,6 @@ const unblockScroll = () => {
 const handleNavClick = () => {
   unblockScroll();
   isMobileMenuOpen.value = false;
-  document.body.classList.remove('no-scroll');
 };
 
 const handleLogoClick = () => {
@@ -60,13 +59,13 @@ const toggleMobileMenu = () => {
   if (isMobileMenuOpen.value) {
     document.body.classList.add('no-scroll');
   } else {
-    document.body.classList.remove('no-scroll');
+    unblockScroll();
   }
 };
 
 watch(() => route.path, () => {
   isMobileMenuOpen.value = false;
-  document.body.classList.remove('no-scroll');
+  unblockScroll();
 });
 
 onMounted(() => {

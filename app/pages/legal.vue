@@ -56,7 +56,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <div class="min-h-screen bg-bg text-primary pt-28 pb-36 px-6 md:px-10 selection:bg-accent selection:text-black">
+  <div class="min-h-screen bg-bg-primary text-primary pt-28 pb-36 px-6 md:px-10 selection:bg-accent selection:text-black">
     <article class="max-w-[800px] mx-auto font-sans leading-[1.85] text-[1.02rem] text-secondary/90">
       
       <!-- Top Bar: Back Link & Language Toggle -->

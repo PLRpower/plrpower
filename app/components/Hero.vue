@@ -56,7 +56,7 @@ onBeforeUnmount(() => {
           <Icon name="uil:github" size="16px" />
           <AsciiOdometerLink text="Github" class="text-inherit" />
         </a>
-        <a href="https://www.linkedin.com/in/paul-thomas-strasbourg/" target="_blank" rel="noopener noreferrer" 
+        <a href="https://www.linkedin.com/in/paul-thomas-cs/" target="_blank" rel="noopener noreferrer" 
            class="group flex items-center gap-2 px-4 py-2.5 border border-white/[0.04] bg-white/[0.01] font-mono text-[0.75rem] text-secondary/60 no-underline hover:text-accent hover:border-accent/15 hover:bg-accent/[0.03] transition-all duration-300">
           <Icon name="uil:linkedin" size="16px" />
           <AsciiOdometerLink text="LinkedIn" class="text-inherit" />

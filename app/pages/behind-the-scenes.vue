@@ -11,7 +11,7 @@ useHead({
 </script>
 
 <template>
-  <main class="min-h-screen bg-bg text-primary pt-28 pb-36 px-6 md:px-10 selection:bg-accent selection:text-black">
+  <main class="min-h-screen bg-bg-primary text-primary pt-28 pb-36 px-6 md:px-10 selection:bg-accent selection:text-black">
     <article class="max-w-[760px] mx-auto font-sans leading-[1.85] text-[1.05rem] text-secondary/90">
       
       <!-- Back Link -->
@@ -95,7 +95,7 @@ useHead({
       </h2>
 
       <p class="mb-6">
-        For project showcase visuals ([AsciiImage.vue](file:///C:/Users/pault/WebstormProjects/portfolio/app/components/AsciiImage.vue)), I built a dynamic client-side rasterization pipeline. Source WebP assets are sampled into an off-screen memory canvas and converted on the fly:
+        For project showcase visuals (<code class="font-mono text-xs px-1.5 py-0.5 bg-white/[0.06] text-accent">AsciiImage.vue</code>), I built a dynamic client-side rasterization pipeline. Source WebP assets are sampled into an off-screen memory canvas and converted on the fly:
       </p>
 
       <ol class="list-decimal pl-6 mb-6 space-y-2">
@@ -105,19 +105,19 @@ useHead({
         <li><strong>Sub-Pixel Layout Alignment:</strong> Monospace horizontal step scaling preventing glyph overlap across arbitrary viewport widths.</li>
       </ol>
 
-      <!-- Section: Nuxt 3 & Core Architecture -->
+      <!-- Section: Nuxt 4 & Core Architecture -->
       <h2 class="font-display text-2xl md:text-3xl font-bold text-primary tracking-tight mt-14 mb-6">
-        3. Core Architecture: Nuxt 3, Nitro & Strict TypeScript
+        3. Core Architecture: Nuxt 4, Nitro & Strict TypeScript
       </h2>
 
       <p class="mb-6">
-        The application is structured on Nuxt 3 with the Nitro server engine, configured for hybrid static/server rendering:
+        The application is structured on Nuxt 4 with the Nitro server engine, configured for hybrid static/server rendering:
       </p>
 
       <ul class="list-disc pl-6 mb-6 space-y-2">
         <li><strong>Strict TypeScript:</strong> End-to-end typed contracts for project data models, canvas cell memory states, and Schema.org structured metadata.</li>
         <li><strong>Tree-Shaking & Auto-Imports:</strong> Composition API architecture eliminating dead code and keeping runtime bundle weight minimal.</li>
-        <li><strong>File-Based Routing:</strong> Dynamic typed project pages (<code class="font-mono text-xs text-accent">/projects/[id].vue</code>) with automated edge Open Graph image generation powered by Sharp.</li>
+        <li><strong>File-Based Routing:</strong> Dynamic typed project pages (<code class="font-mono text-xs text-accent">/projects/[id].vue</code>) with structured metadata and prerendered routes.</li>
       </ul>
 
       <!-- Section: Performance & Rendering Discipline -->
@@ -156,7 +156,7 @@ useHead({
       <!-- Final Links -->
       <div class="mt-14 pt-8 border-t border-white/[0.08] flex flex-wrap gap-6 font-mono text-xs">
         <a
-          href="https://github.com/PLRpower/plrpower"
+          href="https://github.com/PLRpower/portfolio"
           target="_blank"
           rel="noopener noreferrer"
           class="inline-flex items-center gap-1.5 text-accent hover:underline"
@@ -177,6 +177,3 @@ useHead({
     </article>
   </main>
 </template>
-
-<style scoped>
-</style>

@@ -24,7 +24,7 @@ onBeforeUnmount(() => {
         <span class="font-handwriting text-[clamp(1.5rem,4vw,2.2rem)] tracking-wider text-accent block">
           Hello, I am
         </span>
-        <h1 class="sr-only">Paul Thomas — AI & Embedded Systems Engineer, CS Student & Researcher</h1>
+        <h1 class="sr-only">Paul Thomas — Machine Learning & AI Engineer, CS Student & Researcher</h1>
       </div>
 
       <AsciiBanner @ready="isReady = true" />
@@ -32,15 +32,15 @@ onBeforeUnmount(() => {
       <div class="hero-item flex flex-col items-start text-left mt-6 md:mt-8" 
            style="--delay: 0.30s;">
         <h2 class="text-[clamp(0.875rem,1.5vw,1.05rem)] font-normal tracking-wider text-primary/90 mt-4">
-          <span class="font-handwriting text-[clamp(1.05rem,2vw,1.35rem)] align-baseline font-normal mr-1.5 leading-none text-accent">An</span>
-          ML/AI & Embedded Systems Engineering Apprentice at LINEACT Research Laboratory · CS Student at CESI
+          <span class="font-handwriting text-[clamp(1.05rem,2vw,1.35rem)] align-baseline font-normal mr-1.5 leading-none text-accent">A</span>
+          Machine Learning & AI Engineering Apprentice at LINEACT Research Laboratory · CS Student at CESI
         </h2>
       </div>
       <div class="hero-item flex flex-col items-start text-left" 
            style="--delay: 0.45s;">
         <p class="text-[clamp(0.875rem,1.5vw,1.05rem)] font-normal tracking-wider text-primary/90 mt-3">
           <span class="font-handwriting text-[clamp(1.05rem,2vw,1.35rem)] align-baseline font-normal mr-1.5 leading-none text-accent">Currently seeking</span>
-          a 3 to 4-month international research/engineering internship starting June–July 2027.
+          a 3 to 4-month international ML/AI research or engineering internship starting June–July 2027.
         </p>
       </div>
 

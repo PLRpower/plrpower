@@ -21,7 +21,7 @@
             </h2>
 
             <p class="text-secondary/70 text-sm md:text-base leading-relaxed mb-10">
-              Currently seeking a <span class="text-accent font-medium">3 to 4-month international internship</span> starting June–July 2027. Have an exciting research idea, AI/embedded engineering opportunity, or want to collaborate? Send a message or reach out directly.
+              Currently seeking a <span class="text-accent font-medium">3 to 4-month international internship</span> starting June–July 2027. Have a research idea, Machine Learning / AI engineering opportunity, or want to collaborate? Send a message or reach out directly.
             </p>
           </div>
 
@@ -144,10 +144,7 @@
                   </button>
 
                   <p class="font-mono text-[11px] text-secondary/50 leading-relaxed">
-                    Submitted data is processed solely to respond to your inquiry (GDPR).
-                    <span class="block">
-                      View the <NuxtLink to="/legal#en-privacy" class="text-accent/80 hover:text-accent underline">Legal Notice & Privacy Policy</NuxtLink>.
-                    </span>
+                    No data is stored or shared. For more details: <NuxtLink to="/legal#en-privacy" class="text-accent/80 hover:text-accent underline">Privacy Policy</NuxtLink>.
                   </p>
                 </div>
                 

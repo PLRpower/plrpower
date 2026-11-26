@@ -1,8 +1,8 @@
 <script setup lang="ts">
 useHead({
-  title: 'Paul Thomas | AI / ML & Embedded Systems Engineer & Student',
+  title: 'Paul Thomas | Machine Learning & AI Engineer & CS Student',
   meta: [
-    { name: 'description', content: 'CS engineering student & apprentice researcher at LINEACT Laboratory in AI, Embedded Systems and Machine Learning.' }
+    { name: 'description', content: 'CS engineering student & Machine Learning / AI research apprentice at LINEACT Laboratory specializing in deep learning, computer vision, and Federated Learning.' }
   ]
 })
 </script>

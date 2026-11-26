@@ -66,7 +66,7 @@ const currentYear = new Date().getFullYear();
             </div>
             
             <p class="text-sm text-secondary/70 leading-relaxed max-w-md font-sans">
-              Computer Science student specializing in AI / Machine Learning and Embedded Systems Engineering.
+              Computer Science engineering student specializing in Machine Learning and AI Engineering.
             </p>
           </div>
 

@@ -1,6 +1,6 @@
 # Paul Thomas — Portfolio & Engineering Context
 
-> Computer Science Engineering Student & Apprentice Researcher in AI, Embedded Systems, and Federated Learning.
+> Computer Science Engineering Student & Machine Learning / AI Research Apprentice specializing in Deep Learning, Computer Vision, and Federated Learning.
 
 ## Summary
 

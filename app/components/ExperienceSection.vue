@@ -181,7 +181,7 @@ const experiencesData = [
     company: 'LINEACT Laboratory',
     date: 'Oct 2025 – Present',
     shortYear: '2025 — Present',
-    durationLabel: '3 years',
+    durationLabel: '3-yr track',
     status: 'Apprenticeship',
     description: 'R&D in Artificial Intelligence, Embedded Systems, and Distributed Computing. Designing and evaluating a distributed Federated Learning infrastructure running across physical Raspberry Pi clusters and high-performance aggregation servers.',
     techs: ['Python', 'PyTorch / TF', 'Federated Learning', 'Edge AI', 'MQTT / Sockets', 'Linux IPC', 'Docker Swarm'],

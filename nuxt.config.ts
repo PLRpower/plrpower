@@ -61,8 +61,8 @@ export default defineNuxtConfig({
   },
   site: {
     url: 'https://pthomas.fr',
-    name: 'Paul Thomas — AI & Embedded Systems Engineer',
-    description: 'CS engineering student & apprentice researcher at LINEACT Laboratory in AI, Embedded Systems and Federated Learning. Seeking an international internship for 2027.'
+    name: 'Paul Thomas — Machine Learning & AI Engineer',
+    description: 'CS engineering student & Machine Learning / AI research apprentice at LINEACT Laboratory specializing in deep learning, computer vision, and Federated Learning. Seeking an international internship for 2027.'
   },
   app: {
     head: {

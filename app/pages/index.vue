@@ -18,11 +18,11 @@ import { onMounted } from 'vue';
 // ─── SEO ───────────────────────────────────────────────────────────
 
 useSeoMeta({
-  title: 'Paul Thomas — AI & Embedded Systems Engineer | CS Student & Researcher',
-  description: 'CS engineering student & apprentice researcher at LINEACT Laboratory in AI, Embedded Systems and Federated Learning. Seeking an international internship for 2027.',
-  keywords: 'Paul Thomas, Engineer, Researcher, Student, Internship, Federated Learning, Laboratory, Apprentice, Artificial Intelligence, Machine learning, Embedded, Systems',
-  ogTitle: 'Paul Thomas — AI & Embedded Systems Engineer | CS Student & Researcher',
-  ogDescription: 'CS engineering student & apprentice researcher at LINEACT Laboratory in AI, Embedded Systems and Federated Learning. Seeking an international internship for 2027.',
+  title: 'Paul Thomas — Machine Learning & AI Engineer | CS Student & Researcher',
+  description: 'CS engineering student & Machine Learning / AI research apprentice at LINEACT Laboratory specializing in deep learning, computer vision, and Federated Learning. Seeking an international internship for 2027.',
+  keywords: 'Paul Thomas, Machine Learning Engineer, AI Engineer, Deep Learning, Computer Vision, Federated Learning, PyTorch, Researcher, Student, Internship, LINEACT Laboratory, Apprentice',
+  ogTitle: 'Paul Thomas — Machine Learning & AI Engineer | CS Student & Researcher',
+  ogDescription: 'CS engineering student & Machine Learning / AI research apprentice at LINEACT Laboratory specializing in deep learning, computer vision, and Federated Learning. Seeking an international internship for 2027.',
   ogImage: '/images/og-image.webp',
   twitterCard: 'summary_large_image',
 });
@@ -35,20 +35,20 @@ useHead({
         '@context': 'https://schema.org',
         '@type': 'Person',
         name: 'Paul Thomas',
-        jobTitle: 'AI & Embedded Systems Engineering Student & Apprentice Researcher',
-        description: 'CS engineering student and apprentice researcher at LINEACT Laboratory specializing in Artificial Intelligence, Machine Learning, Embedded Systems, and Federated Learning.',
+        jobTitle: 'Machine Learning & AI Engineering Apprentice & CS Student',
+        description: 'CS engineering student and apprentice researcher at LINEACT Laboratory specializing in Machine Learning, Artificial Intelligence, Computer Vision, and Federated Learning.',
         url: 'https://pthomas.fr',
         sameAs: [
           'https://github.com/PLRpower',
           'https://www.linkedin.com/in/paul-thomas-cs/'
         ],
         knowsAbout: [
-          'Artificial Intelligence',
           'Machine Learning',
-          'Embedded Systems',
+          'Artificial Intelligence',
+          'Deep Learning',
+          'Computer Vision',
           'Federated Learning',
-          'Systems Engineering',
-          'Research'
+          'Edge AI'
         ],
         worksFor: {
           '@type': 'ResearchOrganization',

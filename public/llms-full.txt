@@ -2,13 +2,13 @@
 
 ## 1. Identity & Contact Information
 - Full Name: Paul Thomas
-- Current Position: Computer Science Engineering Student & Apprentice Research Engineer
+- Current Position: Computer Science Engineering Student & Machine Learning / AI Research Apprentice
 - Affiliation: LINEACT CESI Research Laboratory (Strasbourg, France) & CESI Graduate School of Engineering
 - Email: contact@pthomas.fr
 - Portfolio: https://pthomas.fr
 - GitHub: https://github.com/PLRpower
 - LinkedIn: https://www.linkedin.com/in/paul-thomas-cs/
-- Target Goal: 3 to 4-month international internship starting June–July 2027 in AI, Embedded Systems, or Distributed Computing.
+- Target Goal: 3 to 4-month international internship starting June–July 2027 in Machine Learning, AI Engineering, or Distributed ML.
 
 ## 2. Academic & Professional Background
 - **LINEACT Laboratory (CESI Research)**: Apprentice Research Engineer (Oct 2025 – Present, Strasbourg, FR). Focus on distributed Federated Learning frameworks across physical heterogeneous micro-clusters (Raspberry Pi 4 / 5, NVIDIA Jetson, Linux aggregation servers), latency analysis, gradient compression, and non-IID time-series convergence under network constraints.
@@ -173,4 +173,3 @@
 ## 5. Regulatory, Compliance & Privacy Information
 - Legal notice: https://pthomas.fr/legal
 - Host: Vercel Inc. (San Francisco, CA, USA)
-- Cookie Policy: Zero tracking cookies. Cookie-free privacy-respecting metrics (Vercel Analytics). Fully compliant with EU GDPR and French CNIL standards without requiring consent banners.
